@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Social Feed</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <h2>SocialApp</h2>
+
+        <div>
+            <a href="feed.html">Home</a>
+            <a href="profile.html">Profile</a>
+            <a href="login.html">Logout</a>
+        </div>
+    </nav>
+
+    <div class="feed-container">
+
+        <div class="create-post">
+            <h3>Create Post</h3>
+
+            <textarea id="postInput" placeholder="What's on your mind?"></textarea>
+
+            <button onclick="createPost()">Post</button>
+        </div>
+
+        <div id="postsContainer">
+
+            <div class="post">
+                <h4>Prince Hirpara</h4>
+
+                <p>Hello everyone! Welcome to my Social Media App.</p>
+
+                <button onclick="likePost(this)">
+                    👍 Like (<span>0</span>)
+                </button>
+
+                <button onclick="commentPost()">
+                    💬 Comment
+                </button>
+            </div>
+
+            <div class="post">
+                <h4>John Doe</h4>
+
+                <p>This is my first post.</p>
+
+                <button onclick="likePost(this)">
+                    👍 Like (<span>0</span>)
+                </button>
+
+                <button onclick="commentPost()">
+                    💬 Comment
+                </button>
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
